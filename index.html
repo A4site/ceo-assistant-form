@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Executive Assistant to CEO — Declaration & Onboarding Form</title>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #2563eb;
+            --accent-hover: #1d4ed8;
+            --bg: #f1f5f9;
+            --card: #ffffff;
+            --text: #1e293b;
+            --muted: #64748b;
+            --border: #cbd5e1;
+        }
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 24px 16px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            background: var(--card);
+            max-width: 740px;
+            width: 100%;
+            padding: 36px;
+            border-radius: 12px;
+            box-shadow: 0 6px 28px rgba(15, 23, 42, 0.08);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid var(--bg);
+            padding-bottom: 20px;
+            margin-bottom: 26px;
+        }
+        .badge {
+            display: inline-block;
+            background: #dbeafe;
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 5px 12px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            color: var(--primary);
+        }
+        .header p {
+            margin: 8px 0 0;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .section-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--accent);
+            margin: 28px 0 14px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid var(--border);
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+        .form-group {
+            margin-bottom: 16px;
+        }
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 6px;
+            font-size: 14px;
+            color: var(--primary);
+        }
+        .hint {
+            display: block;
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 4px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 11px 12px;
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            font-size: 14px;
+            color: var(--text);
+            background: #ffffff;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        input:focus,
+        textarea:focus,
+        select:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+        }
+        .row {
+            display: flex;
+            gap: 16px;
+        }
+        .row .form-group {
+            flex: 1;
+        }
+        input[type="file"] {
+            background: #f8fafc;
+            padding: 10px;
+            border-radius: 7px;
+            width: 100%;
+            border: 1px dashed var(--border);
+            cursor: pointer;
+            font-size: 13px;
+        }
+        .terms-box {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            padding: 16px;
+            border-radius: 8px;
+            max-height: 240px;
+            overflow-y: auto;
+            font-size: 13.5px;
+            line-height: 1.65;
+            color: #334155;
+            margin-bottom: 16px;
+        }
+        .terms-box p {
+            margin: 0 0 12px;
+        }
+        .terms-box p:last-child {
+            margin-bottom: 0;
+        }
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 24px;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+        .checkbox-group input {
+            margin-top: 4px;
+            transform: scale(1.2);
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+        button {
+            width: 100%;
+            background: var(--accent);
+            color: #ffffff;
+            border: none;
+            padding: 15px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background: var(--accent-hover);
+        }
+        @media (max-width: 620px) {
+            .row {
+                flex-direction: column;
+                gap: 0;
+            }
+            .container {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <span class="badge">Post-Interview Declaration</span>
+        <h1>Executive Assistant to CEO</h1>
+        <p>Candidate Declaration, KYC Verification &amp; Legal Terms Form. Final selection and joining remain subject to company review and approval.</p>
+    </div>
+
+    <!-- Replace YOUR_FIXED_STARTUP_EMAIL@example.com with your fixed startup email address -->
+    <form action="https://formsubmit.co/fixtheek@gmail.com" method="POST" enctype="multipart/form-data">
+
+        <!-- FormSubmit Settings -->
+        <input type="hidden" name="_subject" value="CEO Assistant Declaration Submission">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+
+        <!-- Section 1: Personal Details -->
+        <div class="section-title">1. Personal Details</div>
+
+        <div class="form-group">
+            <label for="fullName">Full Name (As per Aadhaar Card) *</label>
+            <input type="text" id="fullName" name="Full_Name" required placeholder="Enter full name">
+        </div>
+
+        <div class="row">
+            <div class="form-group">
+                <label for="dob">Date of Birth *</label>
+                <input type="date" id="dob" name="Date_of_Birth" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Mobile / WhatsApp Number *</label>
+                <input type="tel" id="phone" name="Phone_Number" required placeholder="+91 9876543210">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required placeholder="candidate@example.com">
+            <span class="hint">Used so the team can reply directly to your submission.</span>
+        </div>
+
+        <div class="form-group">
+            <label for="address">Permanent &amp; Current Address *</label>
+            <textarea id="address" name="Address" rows="3" required placeholder="Enter full residential address with city, state, and PIN code"></textarea>
+        </div>
+
+        <div class="row">
+            <div class="form-group">
+                <label for="joiningAvailability">Preferred Joining Availability *</label>
+                <select id="joiningAvailability" name="Joining_Availability" required>
+                    <option value="">Select availability</option>
+                    <option value="Immediate">Immediate upon selection</option>
+                    <option value="Within 2-3 Days">Within 2–3 days</option>
+                    <option value="Within 1 Week">Within 1 week</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="emergencyContact">Emergency Contact Number *</label>
+                <input type="tel" id="emergencyContact" name="Emergency_Contact" required placeholder="+91 9876543210">
+            </div>
+        </div>
+
+        <!-- Section 2: Aadhaar & Signature Upload -->
+        <div class="section-title">2. Aadhaar &amp; Signature Upload</div>
+
+        <div class="form-group">
+            <label for="aadhaarNumber">Aadhaar Card Number (12 Digits) *</label>
+            <input type="text" id="aadhaarNumber" name="Aadhaar_Number" maxlength="12" pattern="\d{12}" required placeholder="Enter 12-digit Aadhaar number">
+        </div>
+
+        <div class="form-group">
+            <label for="aadhaarFile">Upload Aadhaar Card (PDF, JPG, or PNG) *</label>
+            <input type="file" id="aadhaarFile" name="Aadhaar_Card" accept=".pdf,.jpg,.jpeg,.png" required>
+        </div>
+
+        <div class="form-group">
+            <label for="signatureFile">Upload Signature (Clear photo on plain white paper) *</label>
+            <input type="file" id="signatureFile" name="Signature" accept=".jpg,.jpeg,.png" required>
+        </div>
+
+        <!-- Section 3: Legal Terms & Conditions -->
+        <div class="section-title">3. Legal Terms &amp; Conditions</div>
+
+        <div class="terms-box">
+            <p><strong>1. Strict Confidentiality &amp; Legal Action:</strong> As a candidate/appointee for the Executive Assistant to the CEO role, you will have access to sensitive, internal, and confidential information. If you leak, disclose, share, or expose even a single piece of company information, discussion, data, or matter to any outside party or unauthorized person, strict legal action will be initiated against you.</p>
+
+            <p><strong>2. Workplace Discipline &amp; Zero Casual Misconduct:</strong> You must maintain strict professionalism during work hours. Fooling around, joking around during work, or engaging in casual/unnecessary banter during working hours is strictly prohibited.</p>
+
+            <p><strong>3. No Unnecessary Talk:</strong> Unnecessary talking or distractions during work hours or official communications are not permitted. Keep all communication focused, clear, and purpose-driven.</p>
+
+            <p><strong>4. Timely Meeting Attendance:</strong> You must attend all scheduled meetings on time without delay or excuses.</p>
+
+            <p><strong>5. Leave &amp; Absence Notification:</strong> If you cannot work on a given day or need leave, you must inform the company/CEO in advance and clearly state that you cannot work today and need leave. Uninformed absence or sudden unavailability is not acceptable.</p>
+
+            <p><strong>6. Selection, Onboarding &amp; Accuracy of Details:</strong> Submitting this declaration form follows your interview and is part of the onboarding/selection review. Final selection and joining depend on management approval and verification. You declare that all personal details, Aadhaar information, and signature submitted are true and accurate; false details or breach of terms may result in immediate rejection, termination, and legal action.</p>
+        </div>
+
+        <div class="checkbox-group">
+            <input type="checkbox" id="agreeTerms" name="Terms_And_Conditions_Accepted" value="Agreed" required>
+            <label for="agreeTerms">I have read and agree to all the Legal Terms &amp; Conditions above, and I confirm that the details and documents I am submitting are accurate. *</label>
+        </div>
+
+        <button type="submit">Submit Declaration</button>
+    </form>
+</div>
+
+</body>
+</html>
