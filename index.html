@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Executive Assistant to CEO — Declaration &amp; Onboarding Form</title>
+    <title>Executive Assistant to CEO — Declaration Form</title>
     <style>
         :root {
             --primary: #0f172a;
@@ -94,6 +94,7 @@
         input[type="email"],
         input[type="tel"],
         input[type="date"],
+        input[type="url"],
         textarea,
         select {
             width: 100%;
@@ -118,15 +119,6 @@
         }
         .row .form-group {
             flex: 1;
-        }
-        input[type="file"] {
-            background: #f8fafc;
-            padding: 10px;
-            border-radius: 7px;
-            width: 100%;
-            border: 1px dashed var(--border);
-            cursor: pointer;
-            font-size: 13px;
         }
         .terms-box {
             background: #f8fafc;
@@ -176,16 +168,6 @@
         button:hover {
             background: var(--accent-hover);
         }
-        button:disabled {
-            background: #94a3b8;
-            cursor: not-allowed;
-        }
-        #formStatus {
-            margin-top: 14px;
-            font-size: 14px;
-            font-weight: 600;
-            text-align: center;
-        }
         @media (max-width: 620px) {
             .row {
                 flex-direction: column;
@@ -203,15 +185,12 @@
     <div class="header">
         <span class="badge">Post-Interview Declaration</span>
         <h1>Executive Assistant to CEO</h1>
-        <p>Candidate Declaration, KYC Verification &amp; Legal Terms Form. Final selection and joining remain subject to company review and approval.</p>
+        <p>Candidate Declaration, KYC Details &amp; Legal Terms Form. Final selection and joining remain subject to company review and approval.</p>
     </div>
 
-    <form id="onboardingForm" action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data">
-
-        <!-- Web3Forms Configuration -->
-        <input type="hidden" name="access_key" value="F251f959-c062-4f26-b0ed-98765694d6fd">
-        <input type="hidden" name="subject" value="New CEO Assistant Declaration Submission">
-        <input type="hidden" name="from_name" value="FixTheek Onboarding Portal">
+    <form action="https://formsubmit.co/fixtheek@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New CEO Assistant Declaration Submission">
+        <input type="hidden" name="_template" value="table">
 
         <!-- Section 1: Personal Details -->
         <div class="section-title">1. Personal Details</div>
@@ -259,8 +238,8 @@
             </div>
         </div>
 
-        <!-- Section 2: Aadhaar & Signature Upload -->
-        <div class="section-title">2. Aadhaar &amp; Signature Upload</div>
+        <!-- Section 2: Aadhaar & Signature Details -->
+        <div class="section-title">2. Aadhaar &amp; Signature Details</div>
 
         <div class="form-group">
             <label for="aadhaarNumber">Aadhaar Card Number (12 Digits) *</label>
@@ -268,13 +247,20 @@
         </div>
 
         <div class="form-group">
-            <label for="aadhaarFile">Upload Aadhaar Card (PDF, JPG, or PNG) *</label>
-            <input type="file" id="aadhaarFile" name="Aadhaar_Card" accept=".pdf,.jpg,.jpeg,.png" required>
+            <label for="aadhaarLink">Aadhaar Card Document Link (Google Drive / Cloud Link) *</label>
+            <input type="url" id="aadhaarLink" name="Aadhaar_Card_Link" required placeholder="https://drive.google.com/...">
+            <span class="hint">Share a viewable link of the Aadhaar Card copy.</span>
         </div>
 
         <div class="form-group">
-            <label for="signatureFile">Upload Signature (Clear photo on plain white paper) *</label>
-            <input type="file" id="signatureFile" name="Signature" accept=".jpg,.jpeg,.png" required>
+            <label for="signatureInput">Digital Signature Declaration (Type Full Name as Signature) *</label>
+            <input type="text" id="signatureInput" name="Digital_Signature" required placeholder="Type your full name to sign">
+            <span class="hint">Optional: You can also paste a Google Drive link of your signed photo in the box below.</span>
+        </div>
+
+        <div class="form-group">
+            <label for="signatureLink">Signature Photo Link (Optional)</label>
+            <input type="url" id="signatureLink" name="Signature_Photo_Link" placeholder="https://drive.google.com/...">
         </div>
 
         <!-- Section 3: Legal Terms & Conditions -->
@@ -296,51 +282,12 @@
 
         <div class="checkbox-group">
             <input type="checkbox" id="agreeTerms" name="Terms_And_Conditions_Accepted" value="Agreed" required>
-            <label for="agreeTerms">I have read and agree to all the Legal Terms &amp; Conditions above, and I confirm that the details and documents I am submitting are accurate. *</label>
+            <label for="agreeTerms">I have read and agree to all the Legal Terms &amp; Conditions above, and I confirm that the details I am submitting are accurate. *</label>
         </div>
 
-        <button type="submit" id="submitBtn">Submit Declaration</button>
-        <p id="formStatus"></p>
+        <button type="submit">Submit Declaration</button>
     </form>
 </div>
-
-<script>
-const form = document.getElementById("onboardingForm");
-const statusEl = document.getElementById("formStatus");
-const submitBtn = document.getElementById("submitBtn");
-
-form.addEventListener("submit", async function (e) {
-    e.preventDefault();
-    submitBtn.disabled = true;
-    submitBtn.innerText = "Submitting...";
-    statusEl.innerText = "";
-
-    const formData = new FormData(form);
-
-    try {
-        const response = await fetch("https://api.web3forms.com/submit", {
-            method: "POST",
-            body: formData
-        });
-        const result = await response.json();
-
-        if (result.success) {
-            statusEl.style.color = "#15803d";
-            statusEl.innerText = "Declaration submitted successfully! We have received your details.";
-            form.reset();
-        } else {
-            statusEl.style.color = "#b91c1c";
-            statusEl.innerText = result.message || "Submission failed. Please check your details and try again.";
-        }
-    } catch (err) {
-        statusEl.style.color = "#b91c1c";
-        statusEl.innerText = "Network error while submitting. Please try again.";
-    } finally {
-        submitBtn.disabled = false;
-        submitBtn.innerText = "Submit Declaration";
-    }
-});
-</script>
 
 </body>
 </html>
